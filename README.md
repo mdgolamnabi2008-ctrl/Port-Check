@@ -40,8 +40,8 @@ I learned how TCP connections work and how to distinguish open, closed, filtered
 
 ### Automated Tests — 16/16 PASS
 
-![Automated test results](screenshots/check-test.png)
+![Automated test results](check-test.png)
 
 ### Port Scan Output
 
-![Port scan output](screenshots/scan-test.png)
+![Port scan output](scan-test.png)
